@@ -43,7 +43,7 @@ the following time series:
 
 The `up` time series is useful for instance availability monitoring.
 
-With the [`Set [`extra_scrape_metrics: true`](/docs/prometheus/latest/configuration/configuration/#scrape_config) globally or for an individual scrape job to expose the following additional metrics. The corresponding [`--enable-feature=extra-scrape-metrics` flag](/docs/prometheus/latest/feature_flags/#extra-scrape-metrics) is deprecated.` feature flag](/docs/prometheus/latest/feature_flags/#extra-scrape-metrics) several additional metrics are available:
+Set [`extra_scrape_metrics: true`](/docs/prometheus/latest/configuration/configuration/#scrape_config) globally or for an individual scrape job to expose the following additional metrics. The corresponding [`--enable-feature=extra-scrape-metrics` flag](/docs/prometheus/latest/feature_flags/#extra-scrape-metrics) is deprecated.
 
 * `scrape_timeout_seconds{job="<job-name>", instance="<instance-id>"}`: The configured `scrape_timeout` for a target.
 * `scrape_sample_limit{job="<job-name>", instance="<instance-id>"}`: The configured `sample_limit` for a target. Returns zero if there is no limit configured.
